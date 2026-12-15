@@ -1,0 +1,17 @@
+{
+  "name": "shopify-csv-lint",
+  "version": "1.0.0",
+  "description": "Lint Shopify product CSVs locally for variant, price, image and import errors.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:mejiasd3v/shopify-csv-lint",
+  "bin": {
+    "shopify-csv-lint": "bin/shopify-csv-lint.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

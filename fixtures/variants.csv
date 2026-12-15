@@ -1,0 +1,6 @@
+Handle,Title,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Option3 Name,Option3 Value,Variant Price,Image Src,Status
+linen-tee,"Linen tee, natural",Size,S,Color,Sand,Fit,Relaxed,19.99,https://example.org/tee.jpg,active
+linen-tee,,,M,,Sand,,Relaxed,19.99,,
+linen-tee,,,,,,,,,https://example.org/back.jpg,
+linen-tee,,,,,,,,,https://example.org/detail.jpg,
+silk-tee,Silk tee,Size,S,Color,Sand,Fit,Relaxed,50,,draft

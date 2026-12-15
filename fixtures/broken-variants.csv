@@ -1,0 +1,6 @@
+Handle,Title,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Option3 Name,Option3 Value,Variant Price,Image Src,Status
+linen-tee,Linen tee,Size,S,Color,Sand,Fit,Relaxed,19.99,https://example.org/tee.jpg,active
+linen-tee,,Sizes,M,Shade,Blue,Style,Regular,$19.99,/blue.jpg,published
+linen-tee,,Size,S,Color,Sand,Fit,Relaxed,19.99,,
+Bad Handle,Sun hat,Size,S,,,,,10,,draft
+,Tote,Title,Default Title,,,,,12,,archived
